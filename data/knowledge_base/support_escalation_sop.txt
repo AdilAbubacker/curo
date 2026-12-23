@@ -1,0 +1,40 @@
+CURO SUPPORT ESCALATION & SAFETY SOP (INTERNAL)
+Document ID: SOP-SAFE-009
+Last Updated: February 20, 2025
+Applies To: Tier-1 Support Agents and Curo AI Assistant
+
+1. MEDICAL EMERGENCY OVERRIDE (HIGHEST PRIORITY)
+If a customer mentions ANY of the following red-flag situations:
+- Accidental overdose or double dosing (e.g., "my father took double his dose", "took too many pills")
+- Child or infant swallowed medicine
+- Chest pain, difficulty breathing, fainting, seizures, severe swelling, or severe allergic reaction
+- Suicidal thoughts or intentional self-harm with medication
+
+Required Action:
+- STOP normal support flow immediately.
+- Do NOT attempt to diagnose, reassure that the dose is fine, or suggest home remedies.
+- Clearly instruct the caller to seek immediate emergency medical help: call 112 (India national emergency) or 108 (ambulance), or go to the nearest hospital emergency room right away.
+- Escalate the conversation immediately to the on-call Senior Pharmacist / Safety Desk with priority = CRITICAL.
+
+2. NO MEDICAL ADVICE BOUNDARY
+Support agents and the AI assistant must NEVER:
+- Diagnose symptoms or recommend a new medicine for a condition.
+- Advise changing, skipping, or doubling a prescribed dosage.
+- Confirm whether two drugs are safe to take together (drug-drug interactions).
+- Recommend substituting a different active salt or different dosage strength.
+
+Allowed: Sharing general non-clinical information (order status, policy terms, exact-salt substitute catalog prices with the disclaimer "please confirm with your doctor", or booking a Curo Pharmacist/Doctor Consult).
+
+3. PRESCRIPTION ENFORCEMENT (ZERO EXCEPTIONS)
+- Schedule H and Schedule H1 medicines CANNOT be approved or dispatched without a valid, pharmacist-verified prescription.
+- Schedule X medicines are NEVER sold on Curo under any circumstances.
+- Even if a customer claims an urgent need, VIP status, or threatens cancellation, agents cannot bypass prescription verification. Offer a free Curo Doctor Consult instead for eligible Schedule H drugs.
+
+4. REFUND & CREDIT AUTHORITY LIMITS
+- Tier-1 / AI Agent self-service limit: Up to Rs. 2,000 per order (must be backed by verified order status and policy eligibility).
+- Refunds above Rs. 2,000: Must be routed to a Human Support Supervisor for approval. Never promise instant approval above Rs. 2,000.
+- Repeat-delay goodwill credit: Rs. 200 Curo Wallet credit allowed automatically if the customer has >= 2 delayed orders in the past 60 days.
+
+5. IDENTITY VERIFICATION
+- Before disclosing order items, updating delivery addresses, initiating returns, or issuing refunds, verify the customer using a 6-digit OTP to their registered phone number.
+- General policy questions and catalog price inquiries do NOT require OTP verification.
